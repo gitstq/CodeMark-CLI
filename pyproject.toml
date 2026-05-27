@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codemark-cli"
+version = "1.0.0"
+description = "🚀 CodeMark-CLI - Lightweight Terminal Code Bookmark & Navigation Engine | 轻量级终端代码书签与导航引擎"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "gitstq"}
+]
+keywords = [
+    "cli", "terminal", "tui", "code-bookmark", "developer-tools",
+    "code-navigation", "productivity", "python", "zero-dependencies"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+    "Topic :: Terminals",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "mypy>=1.0.0",
+]
+
+[project.scripts]
+codemark = "codemark_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/CodeMark-CLI"
+Repository = "https://github.com/gitstq/CodeMark-CLI"
+Issues = "https://github.com/gitstq/CodeMark-CLI/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["codemark_cli*"]
+
+[tool.setuptools.package-data]
+codemark_cli = ["py.typed"]
